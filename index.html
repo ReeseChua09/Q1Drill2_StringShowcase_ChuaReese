@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Drill 2: Working on Strings</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+      body {
+        font-family: 'Fredoka One', cursive;
+        padding: 20px;
+      }
+
+    .kaomoji {
+        color: #ffb700;
+        }
+        
+    .heading-text {
+        color: #2c428a;
+        }    
+      input, button {
+        color: #e79529;
+        font-family: 'Fredoka One', cursive;
+        margin-top: 10px;
+        padding: 8px;
+        display: block;
+      }
+      #output {
+        margin-top: 20px;
+        white-space: pre-wrap;
+        background: #3f406f;
+        color: #f1f1f1;
+        padding: 15px;
+        border-radius: 5px;
+      }
+
+
+
+    </style>
+  </head>
+  <body>
+
+<h1>
+  <span class="kaomoji">ʚᯓ★</span>
+  <span class="heading-text"> Profile Summary: Meet Our Students</span>
+</h1>
+
+    <label for="name"> My Full Name :</label>
+    <input id="name" type="text" />
+
+    <label for="age">My Age:</label>
+    <input id="age" type="number" />
+
+    <label for="year_level">My Year Level:</label>
+    <input id="year_level" type="number" />
+
+    <label for="campus">My Campus:</label>
+    <input id="campus" type="text" />
+
+    <label for="hobbies">My Hobbies:</label>
+    <input id="hobbies" type="text" />
+
+    <button id="submit-btn">Check My Info</button>
+
+    <div id="output"></div>
+
+    <py-config>
+      [[fetch]]
+      files = ["main.py"]
+    </py-config>
+
+    <script type="py" src="./main.py"></script>
+
+  </body>
+</html>
